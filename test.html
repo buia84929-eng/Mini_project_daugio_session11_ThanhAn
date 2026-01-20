@@ -1,84 +1,74 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="vi">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <style>
-        body{
-            background-color: #FFFFFF;
-        }
-        header{
-            background-color: #C0392B;
-            color:#FFFFFF;
-            width: 1920px;
-            height: 62px;
-            display: flex;
-            justify-content: space-around;
-            align-items: center;
-        }
-        .nav a{
-            text-decoration: none;
-            color:#FFFFFF;
-        }
-        footer{
-            background-color: #2C2C2C;
-            color:#FFFFFF;
-            width: 1920px;
-            height: 78px;
-            text-align: center;
-        }
-        .content{
-            display: flex;
-            justify-content: center;
-        }
-    </style>
+    <title>Phở Nhà - Chuẩn Vị Hà Nội</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
     <header>
-        <div>
-            <h1>PHỞ NHÀ</h1>
+        <div class="container nav-container">
+            <div class="logo">PHỞ NHÀ</div>
+            <nav>
+                <ul>
+                    <li><a href="#">Trang chủ</a></li>
+                    <li><a href="#">Thực đơn</a></li>
+                    <li><a href="#">Liên hệ</a></li>
+                </ul>
+            </nav>
         </div>
-        <nav class="nav">
-            <a href="">Trang chủ</a>
-            <a href="">Thực đơn</a>
-            <a href="">Liên hệ</a>
-        </nav>
     </header>
-    <section>
-        <div class="content">
-            <div>
-            <h3>Phở Ngon - Chuẩn Vị Hà Nội</h3>
-            <p>Nước dùng hầm từ xương bò tươi trong 10 tiếng<br>
-               Thịt bò mềm, bánh phở dai ngon<br>
-               Mở cửa từ 6h sáng mỗi ngày</p>
+
+    <section class="hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h1>Phở Ngon - Chuẩn Vị Hà Nội</h1>
+                <p>Nước dùng hầm từ xương bò tươi trong 10 tiếng</p>
+                <p>Thịt bò mềm, bánh phở dai ngon</p>
+                <p>Mở cửa từ 6h sáng mỗi ngày</p>
             </div>
-            <div>
-                <img src="./pho.png">
+            <div class="hero-image">
+                <img src="./pho.png"" alt="Bát Phở Thơm Ngon"> 
+                </div>
+        </div>
+    </section>
+
+    <section class="menu">
+        <div class="container">
+            <h2 class="section-title">Thực Đơn</h2>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <img src="./Phobo.png" alt="Phở Bò Tái">
+                    <div class="item-info">
+                        <h3>Phở Bò Tái</h3>
+                        <p class="price">55.000đ</p>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <img src="./Phoga.png" alt="Phở Gà">
+                    <div class="item-info">
+                        <h3>Phở Gà</h3>
+                        <p class="price">50.000đ</p>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <img src="./Phodacbiet.png" alt="Phở Đặc Biệt">
+                    <div class="item-info">
+                        <h3>Phở Đặc Biệt</h3>
+                        <p class="price">68.000đ</p>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
-    <section>
-        <h3>Thực Đơn</h3>
-        <div>
-            <div>
-                <img src="./Phobo.png">
-                <p>Phở Bò Tái</p>
-                <p>55.000đ</p>
-            </div>
-            <div>
-                <img src="./Phoga.png">
-                <p>Phở Gà</p>
-                <p>50.000đ</p>
-            </div>
-            <div>
-                <img src="./Phodacbiet.png">
-                <p>Phở Đặc Biệt</p>
-                <p>68.000đ</p>
-            </div>
-        </div>
-    </section>
+
     <footer>
-        <p>Quán Phở Nhà • 123 Đường Giải Phóng, Hà Nội • 0904 123 456</p>
+        <div class="container">
+            <p>Quán Phở Nhà • 123 Đường Giải Phóng, Hà Nội • 0904 123 456</p>
+        </div>
     </footer>
+
+</body>
 </html>
